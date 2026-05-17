@@ -1,0 +1,10 @@
+paper-reviewer-workspace/
+
+*.docx
+*.pdf
+*.doc
+
+__pycache__/
+*.pyc
+
+*审稿报告.md
